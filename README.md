@@ -8,8 +8,9 @@ Code, prompts and skills from the [JSgigs](https://www.youtube.com/@jsgigs4909) 
 |---|---|---|
 | [01: MCP server](01-mcp-server/README.md) | A server that gives an AI assistant live data from npm | [PROMPT.md](01-mcp-server/PROMPT.md) |
 | [02: How MCP really works](02-how-mcp-works/README.md) | A server with no MCP library, so you can read every message | [PROMPT.md](02-how-mcp-works/PROMPT.md) |
+| [03: Build a real MCP server](03-real-mcp-server/README.md) | A server with a tool, a resource and a prompt, using the official SDK | [Three specs](03-real-mcp-server/specs) |
 
-Each lesson has working code, and a prompt that asks an AI coding tool to build the same thing. Lesson 01 also has a `starter` folder to type along with.
+Each lesson has working code, and a prompt or short specs that ask an AI coding tool to build the same thing. Lesson 01 also has a `starter` folder to type along with.
 
 You need Node 22.18 or newer. It runs TypeScript files directly, so there is no build step.
 
