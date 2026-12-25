@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "package-check": {
+      "command": "node",
+      "args": ["src/raw-server.ts"]
+    }
+  }
+}
