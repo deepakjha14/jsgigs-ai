@@ -10,6 +10,7 @@ Code, prompts and skills from the [JSgigs](https://www.youtube.com/@jsgigs4909) 
 | [02: How MCP really works](02-how-mcp-works/README.md) | A server with no MCP library, so you can read every message | [PROMPT.md](02-how-mcp-works/PROMPT.md) |
 | [03: Build a real MCP server](03-real-mcp-server/README.md) | A server with a tool, a resource and a prompt, using the official SDK | [Three specs](03-real-mcp-server/specs) |
 | [04: Add tools to your MCP server](04-progress-and-permission/README.md) | Two new tools: one shows live progress, one asks permission first | [Two specs](04-progress-and-permission/specs) |
+| [05: Put your MCP server online](05-server-online/README.md) | The same server on the internet, with two keys that open different tools | [Two specs](05-server-online/specs) |
 
 Each lesson has working code, and a prompt or short specs that ask an AI coding tool to build the same thing. Lesson 01 also has a `starter` folder to type along with.
 

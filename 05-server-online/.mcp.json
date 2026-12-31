@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "as-teammate": {
+      "type": "http",
+      "url": "${PACKAGE_CHECK_URL:-http://127.0.0.1:3000/mcp}",
+      "headers": { "Authorization": "Bearer ${TEAM_KEY}" }
+    },
+    "as-lead": {
+      "type": "http",
+      "url": "${PACKAGE_CHECK_URL:-http://127.0.0.1:3000/mcp}",
+      "headers": { "Authorization": "Bearer ${LEAD_KEY}" }
+    }
+  }
+}
